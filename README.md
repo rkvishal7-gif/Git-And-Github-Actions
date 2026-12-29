@@ -65,9 +65,18 @@ Rebase keeps history linear. In my practice, `fourth commit` was replayed on top
 ```bash
 git config --global user.name "Your Name"
 git config --global user.email "your@email.com"
-'''
+```
 
+## Practice Screenshots
 
+### Git log and branches
+![Git log](01-git-log-branches.png.jpeg)
+
+### Rebase and fast-forward merge
+![Rebase](02-git-rebase-fast-forward.png.jpeg)
+
+### Merge conflict
+![Merge conflict](03-git-merge-conflict.png.jpeg)
 
 
 
